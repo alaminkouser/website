@@ -4,7 +4,7 @@ Welcome to the repository for my personal website. The project is a highly
 customized and automated full-stack application that leverages modern tools to
 deliver content efficiently.
 
-## 🚀 Overview
+## Overview
 
 This website is served by a lightweight Python **FastAPI** backend and
 dynamically deployed on **Vercel**. It uses **Jinja2 Templates** to deliver
@@ -28,7 +28,7 @@ GitHub Actions.
   `html-minifier-terser`, and `clean-css-cli` to heavily minify all deployed
   HTML, CSS, and JS files, ensuring maximum performance.
 
-## 🗂 Project Structure
+## Project Structure
 
 - `app/`: FastAPI application code.
   - `main.py`: Entry point for FastAPI backend, managing middleware and error
@@ -46,7 +46,7 @@ GitHub Actions.
 - `.github/workflows/`: Contains the powerful GitHub Actions logic for complete
   automation.
 
-## 🛠 CI/CD Pipeline (`build-and-deploy-on-push.yaml`)
+## CI/CD Pipeline (`build-and-deploy-on-push.yaml`)
 
 The robustness of this project derives from its automated GitHub Actions
 workflow, responding to both push events to `main` and recurring daily
@@ -67,7 +67,7 @@ schedules. Features inside the pipeline include:
 6. **Deploy:** Uses Vercel CLI to securely push production-ready artifacts
    entirely to Vercel (production deployments skipped on scheduled runs).
 
-## 💻 Local Development
+## Local Development
 
 ### Prerequisites
 
